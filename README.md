@@ -4,10 +4,10 @@
 
 J'aime transformer des données brutes en pipelines fiables, en dashboards utiles et, de plus en plus, en applications qui exploitent des LLM.
 
-- 🎓 Ingénieur en informatique (EFREI)
-- 💼 Ex-Data Scientist (Natixis) : automatisation de requêtes SQL sur Hadoop/Spark, dashboards Power BI, outil interne Flask
-- 🌱 En ce moment : Airflow, Spark, GCP et applications LLM (Ollama, FastAPI)
-- 📫 Ouvert aux opportunités en **Data / AI Engineering** (CDI ou freelance)
+- Ingénieur en informatique (EFREI)
+- Ex-Data Scientist (Natixis) : automatisation de requêtes SQL sur Hadoop/Spark, dashboards Power BI, outil interne Flask
+- En ce moment : Airflow, Spark, GCP et applications LLM (Ollama, FastAPI)
+- Ouvert aux opportunités en **Data / AI Engineering** (CDI ou freelance)
 
 ### 🛠️ Stack
 
