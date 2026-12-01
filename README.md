@@ -21,6 +21,7 @@ J'aime transformer des données brutes en pipelines fiables, en dashboards utile
 
 | Projet | Description | Stack |
 |---|---|---|
+| [sii-bench-fr](https://github.com/antl78/sii-bench-fr) | Benchmark de 5 LLM sur des questions de santé en français, notés par un LLM-juge avec vérification humaine | Python · API Mistral / Gemini · Ollama · LLM-as-a-judge |
 | [interview-srs](https://github.com/antl78/interview-srs) | Application de révision SQL et Python par répétition espacée | Python · Streamlit · DuckDB |
 | [Bot-chan](https://github.com/antl78/Bot-chan) | Bot d'archivage et d'analyse des messages d'un serveur Discord | Python · discord.py |
 | [Monopoly_KJ](https://github.com/antl78/Monopoly_KJ) | Monopoly personnalisé jouable en ligne à plusieurs, avec éditeurs de plateau et de cartes | JavaScript · Node.js · WebSocket |
